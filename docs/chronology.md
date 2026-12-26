@@ -241,7 +241,7 @@ The returned file for this unit was
 (16,479,448 bytes, MD5 `f9d06b75cefafe395e010ad7041d5edf`,
 SHA256 `552fa5a56d84af08bbe9f36e3320afcf198aed03f86da9c9aef175fb69a7e03a`,
 marker `upgrade_crypt_boot!@2024`). It is kept in
-[`firmware/recovery-2390/`](firmware/recovery-2390/).
+[`firmware/recovery-2390/`](../firmware/recovery-2390/).
 
 The observed good sequence:
 
@@ -268,7 +268,7 @@ with the stock firmware (STP + LLDP "Ruijie"), DHCP, web 200 at /cgi-bin/luci
   DTB sits at the very end of the vmlinux. It can be replaced in place
   (same size or smaller, zero-padded), the vmlinux recompressed with the same
   LZMA parameters and the uImage repacked. This allows DTS iteration without a
-  full kernel rebuild. Script: [`tools/patch_dtb.py`](tools/patch_dtb.py).
+  full kernel rebuild. Script: [`tools/patch_dtb.py`](../tools/patch_dtb.py).
 
 **The second live boot attempt - failed, but did not brick**
 
